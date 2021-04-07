@@ -1,4 +1,7 @@
-`def sq2(x:int) -> float:
+`aa
+aaa
+aaa`
+def sq2(x:int) -> float:
     m = 0x40000000
     r = 0
     nr = 0
@@ -12,4 +15,4 @@
         if m == 0:
             break
     return r
-`
+
