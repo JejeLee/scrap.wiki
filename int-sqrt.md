@@ -1,6 +1,5 @@
-`aa
-aaa
-aaa`
+곱하기 연산을 최소화한 정수형 제곱근 구하기.
+```
 def sq2(x:int) -> float:
     m = 0x40000000
     r = 0
@@ -15,4 +14,4 @@ def sq2(x:int) -> float:
         if m == 0:
             break
     return r
-
+```
